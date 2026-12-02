@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="940" viewBox="0 0 1200 940" font-family="PingFang SC, Microsoft YaHei, Heiti SC, sans-serif">
+  <rect width="1200" height="940" fill="#FAF8F4"/>
+
+  <text x="600" y="46" text-anchor="middle" font-size="26" font-weight="bold" fill="#2C3E50">陪阿森长大 · 有娃后的打喷嚏 · 四机位俯视预设图</text>
+  <text x="600" y="74" text-anchor="middle" font-size="12" fill="#7A6F63">基准：客厅.png＋户型图 v2.12 · 上北下南／左西右东 · 主机位电视柜前朝东拍沙发正脸 · 沙发北端＝墙＋墙后阳台、南端＝边几＋走廊口（详见下方陈设口径）· 仅供看图</text>
+
+  <!-- 房间 -->
+  <rect x="140" y="108" width="920" height="522" fill="#FDFBF7" stroke="#8C7B6B" stroke-width="2.5" rx="6"/>
+  <text x="600" y="100" text-anchor="middle" font-size="13" font-weight="bold" fill="#546E7A">北 N ／ 阳台</text>
+  <text x="600" y="650" text-anchor="middle" font-size="13" font-weight="bold" fill="#546E7A">南 S ／ 客厅入口</text>
+  <text x="96" y="372" text-anchor="middle" font-size="13" font-weight="bold" fill="#546E7A">西 W</text>
+  <text x="1122" y="372" text-anchor="middle" font-size="13" font-weight="bold" fill="#546E7A">东 E</text>
+
+  <!-- 阳台窗 + 白纱帘 -->
+  <rect x="470" y="108" width="260" height="26" fill="#EAF2F8" stroke="#AFC6D8" stroke-width="1.5"/>
+  <g stroke="#C7D9E6" stroke-width="1">
+    <line x1="500" y1="108" x2="500" y2="134"/><line x1="530" y1="108" x2="530" y2="134"/>
+    <line x1="560" y1="108" x2="560" y2="134"/><line x1="590" y1="108" x2="590" y2="134"/>
+    <line x1="620" y1="108" x2="620" y2="134"/><line x1="650" y1="108" x2="650" y2="134"/>
+    <line x1="680" y1="108" x2="680" y2="134"/><line x1="710" y1="108" x2="710" y2="134"/>
+  </g>
+  <text x="600" y="154" text-anchor="middle" font-size="12" fill="#5C7A8A">阳台窗 · 白纱帘（画面左侧方向／主光来源）</text>
+
+  <!-- 斜光带 -->
+  <polygon points="492,136 706,136 946,430 742,430" fill="#F5E6A8" opacity="0.38"/>
+  <text x="700" y="210" text-anchor="middle" font-size="11" fill="#A98B2E">斜光带（全片位置一致）</text>
+
+  <!-- 电视柜 西墙 -->
+  <rect x="146" y="184" width="42" height="320" fill="#EDEAE3" stroke="#B9B0A3" stroke-width="1.5" rx="3"/>
+  <rect x="186" y="250" width="8" height="120" fill="#4A4A4A"/>
+  <text x="167" y="176" text-anchor="middle" font-size="12" fill="#6B6257">电视柜</text>
+  <text x="167" y="524" text-anchor="middle" font-size="11" fill="#8C8175">沿西墙</text>
+
+  <!-- 沙发 东墙 -->
+  <rect x="988" y="196" width="60" height="344" fill="#F0E6DA" stroke="#C9B49C" stroke-width="1.5" rx="12"/>
+  <line x1="988" y1="368" x2="1048" y2="368" stroke="#D8C6B0" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="1018" y="188" text-anchor="middle" font-size="12" fill="#8A6E52">米色布沙发</text>
+  <rect x="950" y="140" width="108" height="15" fill="#DED8CE" stroke="#A99B8A" stroke-width="1.2" rx="2"/>
+  <text x="1004" y="152" text-anchor="middle" font-size="10.5" fill="#6B6257">北端＝墙（墙后阳台）</text>
+  <circle cx="962" cy="572" r="13" fill="#E8D6B8" stroke="#B9A078" stroke-width="1.5"/>
+  <text x="962" y="600" text-anchor="middle" font-size="10.5" fill="#8A6E52">浅木边几</text>
+  <rect x="1000" y="560" width="52" height="28" fill="#F6F1E8" stroke="#A99B8A" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <text x="1026" y="578" text-anchor="middle" font-size="10.5" fill="#6B6257">走廊口</text>
+
+  <!-- 地毯 -->
+  <rect x="300" y="228" width="580" height="292" fill="#F1EEE7" stroke="#DED8CE" stroke-width="1.5" rx="8"/>
+  <text x="318" y="250" font-size="12" fill="#9A9488">米白短绒大地毯</text>
+
+  <!-- 爬行垫 2x2 -->
+  <rect x="508" y="292" width="180" height="146" fill="#E7D3B3" stroke="#CBAF89" stroke-width="1.5" rx="4"/>
+  <line x1="598" y1="292" x2="598" y2="438" stroke="#CBAF89" stroke-width="1"/>
+  <line x1="508" y1="365" x2="688" y2="365" stroke="#CBAF89" stroke-width="1"/>
+  <text x="598" y="456" text-anchor="middle" font-size="12" fill="#8A6E52">暖杏折叠爬行垫（地毯正中）</text>
+
+  <!-- 人物站位 -->
+  <circle cx="1018" cy="270" r="13" fill="#FBE3CE" stroke="#D07E3C" stroke-width="2"/>
+  <text x="1018" y="274" text-anchor="middle" font-size="10" fill="#9A551E">爸</text>
+  <circle cx="1018" cy="462" r="13" fill="#DCE8F5" stroke="#5479A0" stroke-width="2"/>
+  <text x="1018" y="466" text-anchor="middle" font-size="10" fill="#33577A">妈</text>
+  <circle cx="742" cy="430" r="13" fill="#FBE3CE" stroke="#D07E3C" stroke-width="2"/>
+  <text x="742" y="434" text-anchor="middle" font-size="10" fill="#9A551E">妈</text>
+  <circle cx="598" cy="365" r="13" fill="#FBE3CE" stroke="#D07E3C" stroke-width="2"/>
+  <text x="598" y="369" text-anchor="middle" font-size="10" fill="#9A551E">娃</text>
+  <line x1="616" y1="365" x2="664" y2="365" stroke="#D07E3C" stroke-width="2" marker-end="url(#arrowO)"/>
+  <text x="640" y="356" text-anchor="middle" font-size="10" fill="#9A551E">面朝沙发</text>
+  <text x="762" y="520" text-anchor="middle" font-size="11" fill="#5479A0">蓝＝没娃版妈（沙发南端）</text>
+  <text x="762" y="538" text-anchor="middle" font-size="11" fill="#D07E3C">橙＝有娃版（妈垫旁／娃垫中）</text>
+  <text x="1000" y="244" text-anchor="middle" font-size="10" fill="#9A551E">爸：两版同位，沙发北端＝画面左</text>
+
+  <!-- 机位箭头 -->
+  <defs>
+    <marker id="arrowR" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#C0392B"/></marker>
+    <marker id="arrowO" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#D07E3C"/></marker>
+  </defs>
+
+  <circle cx="228" cy="330" r="10" fill="#C0392B"/>
+  <line x1="240" y1="330" x2="962" y2="330" stroke="#C0392B" stroke-width="3" marker-end="url(#arrowR)"/>
+  <text x="600" y="318" text-anchor="middle" font-size="12" font-weight="bold" fill="#C0392B">①主机位 40mm · 镜1/3/7 · 电视柜前西→东拍沙发正脸</text>
+
+  <circle cx="228" cy="470" r="10" fill="#C0392B"/>
+  <line x1="240" y1="470" x2="600" y2="470" stroke="#C0392B" stroke-width="3" marker-end="url(#arrowR)"/>
+  <text x="420" y="492" text-anchor="middle" font-size="11" font-weight="bold" fill="#C0392B">②近景 50mm · 镜2/6 · 西→东</text>
+
+  <circle cx="452" cy="400" r="10" fill="#C0392B"/>
+  <line x1="464" y1="400" x2="962" y2="400" stroke="#C0392B" stroke-width="3" marker-end="url(#arrowR)"/>
+  <text x="700" y="390" text-anchor="middle" font-size="11" font-weight="bold" fill="#C0392B">③贴地 24mm · 镜4/5/9 · 西→东（同主机位朝向、离地10公分）</text>
+
+  <circle cx="1076" cy="365" r="10" fill="#C0392B"/>
+  <line x1="1068" y1="365" x2="760" y2="365" stroke="#C0392B" stroke-width="3" marker-end="url(#arrowR)"/>
+  <text x="1076" y="340" text-anchor="middle" font-size="11" font-weight="bold" fill="#C0392B">④沙发后 50mm</text>
+  <text x="1076" y="412" text-anchor="middle" font-size="10" fill="#C0392B">镜8/10 · 东→西 · 朝宝宝正脸</text>
+
+  <!-- 图例 -->
+  <rect x="160" y="566" width="180" height="52" fill="#FFFFFF" stroke="#D8D0C4" stroke-width="1" rx="4"/>
+  <circle cx="178" cy="582" r="6" fill="#C0392B"/>
+  <text x="192" y="586" font-size="11" fill="#5A5147">红点箭头＝机位与朝向</text>
+  <circle cx="178" cy="603" r="6" fill="#FBE3CE" stroke="#D07E3C" stroke-width="2"/>
+  <text x="192" y="607" font-size="11" fill="#5A5147">橙圈＝有娃版／爸两版同位</text>
+
+  <!-- 成片画面预期 -->
+  <line x1="60" y1="662" x2="1140" y2="662" stroke="#CCC4B8" stroke-width="1"/>
+  <text x="60" y="690" font-size="15" font-weight="bold" fill="#2C3E50">成片画面预期（所有「画面左／右」照这一栏写，不照俯视图写）</text>
+
+  <text x="60" y="722" font-size="13" font-weight="bold" fill="#C0392B">①主机位 西→东（镜1/3/7）</text>
+  <text x="310" y="722" font-size="12.5" fill="#4A433B">画面左＝沙发北端爸爸，紧挨墙、墙后阳台（纱帘不贴扶手）；画面右＝沙发南端妈妈，紧挨浅木边几＋走廊口；画面里没有柜子；</text>
+  <text x="310" y="740" font-size="12.5" fill="#4A433B">两人正脸朝镜头；没娃版中间空一位、地毯全空，有娃版地毯正中是爬行垫与宝宝（拍到后脑勺）、妈妈坐垫子边；两版同机位同构图同光带。</text>
+
+  <text x="60" y="770" font-size="13" font-weight="bold" fill="#C0392B">②近景 西→东（镜2/6）</text>
+  <text x="310" y="770" font-size="12.5" fill="#4A433B">同主机位朝向、只换 50mm 近景；镜2 画框右侧＝妈妈（南端、被震一抖那侧），镜6 留沙发靠背一角做参照；近景不出现柜子与贴沙发纱帘。</text>
+
+  <text x="60" y="796" font-size="13" font-weight="bold" fill="#C0392B">③贴地 西→东（镜4/5/9）</text>
+  <text x="310" y="796" font-size="13" fill="#4A433B">与主机位同朝向（都朝东拍沙发），只换离地十公分；画面前景＝宝宝后脑勺／头顶，画面深处＝沙发上的爸爸正脸；拍不到阳台。</text>
+
+  <text x="60" y="822" font-size="13" font-weight="bold" fill="#C0392B">④沙发后 东→西（镜8/10）</text>
+  <text x="310" y="822" font-size="13" fill="#4A433B">从沙发靠背一侧朝西拍，与前三组方向相反；前景＝虚化的沙发靠背，画面深处＝爬行垫与宝宝正脸（宝宝面朝东/沙发）；拍不到电视柜正面。</text>
+
+  <line x1="60" y1="844" x2="1140" y2="844" stroke="#CCC4B8" stroke-width="1"/>
+  <text x="60" y="868" font-size="12" fill="#7A6F63">关键约束：镜1＝镜3 完全同机位同构图（对位轴）；①②③朝东、④朝西不得混；斜光带位置全片一致；无任何画面文字。</text>
+  <text x="60" y="892" font-size="12" fill="#B0541E">站位口径：男左女右＝爸爸沙发北端（画面左）、妈妈沙发南端（画面右）；宝宝面朝沙发（东），故③从西拍到后脑勺、④从东拍到正脸。</text>
+  <text x="60" y="914" font-size="12" fill="#B0541E">陈设口径：画面左（北）沙发北端＝墙＋墙后阳台（纱帘不贴沙发扶手）；画面右（南）沙发南端＝浅木边几＋走廊口；画面里没有柜子（电视柜在机位背后）。</text>
+</svg>
