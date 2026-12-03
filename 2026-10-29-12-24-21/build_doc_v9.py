@@ -10,16 +10,30 @@ BASE = os.path.dirname(os.path.abspath(__file__))
 d = json.load(open(os.path.join(BASE, '重排.json'), encoding='utf-8'))
 bao, rest = d['bao'], d['rest']
 
-# 是否已生成剧本：选题文件夹下存在对应子文件夹（含剧本文件）的主题打勾
+# 是否已生成剧本：选题/ 下（按周分层）对应编号文件夹内有剧本文件的打勾
+# 是否已生成视频：按用户 2026-12-03 确认，目前只有 B04、B11 已出视频
 选题_DIR = os.path.join(BASE, '..', '选题')
+allnos = set(r['no'] for r in bao + rest)
 SCRIPT_DONE = set()
 if os.path.isdir(选题_DIR):
-    allnos = set(r['no'] for r in bao + rest)
-    for name in os.listdir(选题_DIR):
-        if name in allnos and os.path.isdir(os.path.join(选题_DIR, name)):
-            SCRIPT_DONE.add(name)
+    for root, dirs, files in os.walk(选题_DIR):
+        for name in dirs:
+            if name not in allnos:
+                continue
+            folder = os.path.join(root, name)
+            # 文件夹里要有剧本/分镜类文件才算已出剧本（空文件夹不打勾）
+            has_script = any(
+                f.endswith('.md') or '剧本' in f or '分镜' in f
+                for f in os.listdir(folder)
+                if os.path.isfile(os.path.join(folder, f))
+            )
+            if has_script:
+                SCRIPT_DONE.add(name)
+VIDEO_DONE = {'B04', 'B11'}
 def sc(no):
     return '✓' if no in SCRIPT_DONE else ''
+def vc(no):
+    return '✓' if no in VIDEO_DONE else ''
 
 CATS = ['家长博弈', '科学育儿梗', '家庭关系', '成长节点', '温情', '搞怪动作']
 CAT_D = {
@@ -90,7 +104,7 @@ parts.append("<h2 style='font-size:15pt'>表一 · 爆款池（%d 条）</h2>" %
 parts.append("<p>按综合分从高到低。点看详情请在本地深色仪表盘「选题重排表.html」。</p>")
 parts.append(TABLE_OPEN + th(['是否已生成剧本', '是否已生成视频', '序', '编号', '六类', '重评', '日期', '选题', '时长', '强度', '分']))
 for i, r in enumerate(bao):
-    parts.append(row([sc(r['no']), '', i + 1, r['no'], r['cat'], r['new'], r.get('date', '—'), r['title'], r['dur'], r['vis'], '%.1f' % r['score']]))
+    parts.append(row([sc(r['no']), vc(r['no']), i + 1, r['no'], r['cat'], r['new'], r.get('date', '—'), r['title'], r['dur'], r['vis'], '%.1f' % r['score']]))
 parts.append("</table>")
 
 # 表二 总表（其余）
@@ -106,7 +120,7 @@ for i, r in enumerate(rest_sorted, 1):
         note = '依恋+%.1f' % r['attach']
     if r.get('pen'):
         note = (note + ' ' if note else '') + '扣%.1f' % r['pen']
-    parts.append(row([sc(r['no']), '', i, r['no'], r['cat'], r['new'], r.get('date', '—'), r['title'], '%.1f' % r['score'], r['dur'], r['vis'], note]))
+    parts.append(row([sc(r['no']), vc(r['no']), i, r['no'], r['cat'], r['new'], r.get('date', '—'), r['title'], '%.1f' % r['score'], r['dur'], r['vis'], note]))
 parts.append("</table>")
 
 # 六类分表
@@ -118,7 +132,7 @@ for c in CATS:
     parts.append("<h2 style='font-size:15pt'>表 · %s（%d 条，最高 %.1f）</h2>" % (c, n, mx))
     parts.append(TABLE_OPEN + th(['是否已生成剧本', '是否已生成视频', '组内序', '编号', '档', '日期', '选题', '分', '时长', '强度', '总名次']))
     for j, r in enumerate(s):
-        parts.append(row([sc(r['no']), '', j + 1, r['no'], r['new'], r.get('date', '—'), r['title'], '%.1f' % r['score'], r['dur'], r['vis'], rank[r['no']]]))
+        parts.append(row([sc(r['no']), vc(r['no']), j + 1, r['no'], r['new'], r.get('date', '—'), r['title'], '%.1f' % r['score'], r['dur'], r['vis'], rank[r['no']]]))
     parts.append("</table>")
 
 # 附录 移出
@@ -126,7 +140,7 @@ parts.append("<p>---</p>")
 parts.append("<h2 style='font-size:15pt'>附录 · 从爆款池移出的 %d 条</h2>" % len(moved))
 parts.append(TABLE_OPEN + th(['是否已生成剧本', '是否已生成视频', '编号', '六类', '新档', '分', '选题']))
 for r in moved:
-    parts.append(row([sc(r['no']), '', r['no'], r['cat'], r['new'], '%.1f' % r['score'], r['title']]))
+    parts.append(row([sc(r['no']), vc(r['no']), r['no'], r['cat'], r['new'], '%.1f' % r['score'], r['title']]))
 parts.append("</table>")
 
 parts.append("</div>")
