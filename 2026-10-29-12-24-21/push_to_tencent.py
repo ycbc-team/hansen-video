@@ -2,8 +2,14 @@
 """把本地 HTML 整篇覆盖到腾讯文档（doc-mcp overwrite_doc_with_html）。"""
 import base64, json, subprocess, sys, os
 
-SKILL_DIR = "/Users/bettychan/.workbuddy/plugins/cache/workbuddy-builtin/tencent-docs-plugin/5.9.3-wb.42398134.gd4692421.h1dfe572c384a/skills/tencent-docs"
-TENC = os.path.join(SKILL_DIR, "tencentdocs.py")
+# 自动取版本号最高的 tencent-docs skill 目录（插件升级后不用手改）
+import glob
+_BASE = "/Users/bettychan/.workbuddy/plugins/cache/workbuddy-builtin/tencent-docs-plugin"
+_cands = glob.glob(os.path.join(_BASE, "*", "skills", "tencent-docs", "tencentdocs.py"))
+if not _cands:
+    raise RuntimeError("找不到 tencentdocs.py，请检查插件是否安装")
+TENC = max(_cands, key=lambda p: tuple(int(x) for x in os.path.basename(os.path.dirname(os.path.dirname(os.path.dirname(p)))).split("-")[0].split(".") if x.isdigit()))
+print("using:", TENC)
 
 def push(file_id, html_path):
     html = open(html_path, encoding='utf-8').read()
