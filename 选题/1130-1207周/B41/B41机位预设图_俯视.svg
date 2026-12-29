@@ -1,0 +1,120 @@
+<svg viewBox="0 0 760 1160" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>B41《拉粑粑统一表情》五机位俯视图</title>
+<desc>客餐厅俯视平面图，标出电视柜沙发爬行垫与餐桌儿童餐椅方位、餐厅全片去岛台、各机位位置朝向镜号、人物道具站位及成片画面预期。</desc>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect x="0" y="0" width="760" height="1160" fill="#ffffff"/>
+<text x="40" y="32" font-size="15" font-weight="600" fill="#1f2328">B41 五机位俯视图（西柜东沙发 · 四张表情锚均有正脸机位 · 餐厅去岛台 · C5 前移版）</text>
+
+<!-- 客厅 -->
+<text x="40" y="62" font-size="13" font-weight="600" fill="#1f2328">① 客厅 SC-01（3／6 月龄，段1—2）</text>
+<rect x="40" y="72" width="680" height="320" rx="8" fill="#faf9f6" stroke="#d0d7de" stroke-width="1.2"/>
+<text x="380" y="91" font-size="11" fill="#656d76" text-anchor="middle">北 · 生活阳台 D3／白纱帘（采光主亮，从北漫入）</text>
+<rect x="52" y="104" width="40" height="264" rx="3" fill="#ddf4ff" stroke="#54aeff" stroke-width="1"/>
+<text x="72" y="236" font-size="11" fill="#1f2328" transform="rotate(-90 72 236)" text-anchor="middle">电视柜（西·南北走向）</text>
+<rect x="668" y="104" width="40" height="234" rx="3" fill="#dafbe1" stroke="#4ac26b" stroke-width="1"/>
+<text x="688" y="221" font-size="11" fill="#1f2328" transform="rotate(-90 688 221)" text-anchor="middle">沙发（东·南北走向）</text>
+<rect x="226" y="126" width="360" height="216" rx="4" fill="#f6f2eb" stroke="#d8d0c4" stroke-width="1"/>
+<rect x="262" y="152" width="264" height="164" rx="4" fill="#fff1c5" stroke="#d4a72c" stroke-width="1"/>
+<text x="238" y="144" font-size="10" fill="#1f2328">米白大地毯（下）＋暖燕麦爬行垫（上）</text>
+<text x="238" y="158" font-size="10" fill="#656d76">两层不同颜色的边同时可见</text>
+<rect x="620" y="340" width="38" height="22" rx="3" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="639" y="355" font-size="10" fill="#1f2328" text-anchor="middle">边几</text>
+<circle cx="648" cy="296" r="7" fill="#ffebe9" stroke="#ff8182" stroke-width="1"/>
+<text x="648" y="296" font-size="9" fill="#1f2328" text-anchor="middle" dominant-baseline="central">妈</text>
+<text x="592" y="282" font-size="10" fill="#1f2328">段1 妈抱森3</text>
+<text x="546" y="360" font-size="10" fill="#656d76">奶瓶＋尿布</text>
+<circle cx="394" cy="216" r="8" fill="#ffebe9" stroke="#ff8182" stroke-width="1"/>
+<text x="394" y="216" font-size="9" fill="#1f2328" text-anchor="middle" dominant-baseline="central">森6</text>
+<text x="408" y="220" font-size="10" fill="#1f2328">趴垫中·脸朝南↓·双手握牙胶</text>
+<circle cx="394" cy="272" r="8" fill="#fbefff" stroke="#c297ff" stroke-width="1"/>
+<text x="394" y="272" font-size="9" fill="#1f2328" text-anchor="middle" dominant-baseline="central">妈</text>
+<text x="408" y="276" font-size="10" fill="#656d76">垫南边侧坐·整理垫边纸尿裤</text>
+<circle cx="394" cy="168" r="8" fill="#fbefff" stroke="#c297ff" stroke-width="1"/>
+<text x="394" y="168" font-size="9" fill="#1f2328" text-anchor="middle" dominant-baseline="central">爸</text>
+<text x="408" y="172" font-size="10" fill="#656d76">垫北侧看娃·递纸尿裤</text>
+<!-- 机位 markers 客厅 -->
+<circle cx="118" cy="368" r="11" fill="#ddf4ff" stroke="#54aeff" stroke-width="1.2"/>
+<text x="118" y="368" font-size="9" fill="#1f2328" text-anchor="middle" dominant-baseline="central">C1</text>
+<line x1="129" y1="362" x2="638" y2="316" stroke="#0969da" stroke-width="1.6" marker-end="url(#a)"/>
+<circle cx="248" cy="368" r="11" fill="#fff8c5" stroke="#d4a72c" stroke-width="1.2"/>
+<text x="248" y="368" font-size="9" fill="#1f2328" text-anchor="middle" dominant-baseline="central">C2</text>
+<line x1="256" y1="360" x2="386" y2="224" stroke="#9a6700" stroke-width="1.6" marker-end="url(#a)"/>
+<circle cx="394" cy="340" r="11" fill="#ccf5f1" stroke="#3fb9a8" stroke-width="1.2"/>
+<text x="394" y="340" font-size="9" fill="#1f2328" text-anchor="middle" dominant-baseline="central">C3</text>
+<line x1="394" y1="329" x2="394" y2="226" stroke="#1a7f72" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="40" y="412" font-size="10" fill="#1f2328">C1 客厅沙发主机位（镜1/2/3，镜2 同机位推近 50mm）　C2 爬行垫三人机位（镜4/6）　C3 趴卧正脸贴地机位（镜5，南端贴地约 10cm 朝北）</text>
+<text x="40" y="428" font-size="10" fill="#656d76">南 · 客餐交界（开放式空间，走廊口 D2 在客餐相接处右侧）；C1／C2／C3 均在客厅南端、朝北拍</text>
+
+<!-- 餐厅 -->
+<text x="40" y="464" font-size="13" font-weight="600" fill="#1f2328">② 餐厅 SC-02（8 月龄，段3—4）</text>
+<rect x="40" y="474" width="680" height="290" rx="8" fill="#faf9f6" stroke="#d0d7de" stroke-width="1.2"/>
+<text x="380" y="493" font-size="11" fill="#656d76" text-anchor="middle">北 · 西厨空地（餐桌北端外侧为空地，全片去岛台）</text>
+<rect x="52" y="506" width="40" height="236" rx="3" fill="#ddf4ff" stroke="#54aeff" stroke-width="1"/>
+<text x="72" y="624" font-size="11" fill="#1f2328" transform="rotate(-90 72 624)" text-anchor="middle">餐边柜（西·南北走向）</text>
+<rect x="668" y="506" width="40" height="236" rx="3" fill="#f0f0f0" stroke="#d0d7de" stroke-width="1"/>
+<text x="688" y="624" font-size="11" fill="#1f2328" transform="rotate(-90 688 624)" text-anchor="middle">东侧实墙</text>
+<rect x="318" y="552" width="104" height="160" rx="3" fill="#fff8c5" stroke="#d4a72c" stroke-width="1"/>
+<text x="386" y="612" font-size="11" fill="#1f2328" text-anchor="middle">餐桌</text>
+<text x="386" y="628" font-size="10" fill="#656d76" text-anchor="middle">南北走向</text>
+<text x="386" y="648" font-size="10" fill="#656d76" text-anchor="middle">平行西柜墙</text>
+<text x="386" y="664" font-size="10" fill="#656d76" text-anchor="middle">三只球罩同亮</text>
+<rect x="292" y="574" width="20" height="28" rx="3" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<rect x="292" y="646" width="20" height="28" rx="3" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<rect x="428" y="574" width="20" height="28" rx="3" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<rect x="428" y="646" width="20" height="28" rx="3" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<!-- 儿童餐椅 -->
+<rect x="334" y="718" width="72" height="36" rx="5" fill="#ffebe9" stroke="#ff8182" stroke-width="1.2"/>
+<circle cx="370" cy="730" r="7" fill="#fbefff" stroke="#c297ff" stroke-width="1"/>
+<text x="370" y="730" font-size="9" fill="#1f2328" text-anchor="middle" dominant-baseline="central">森8</text>
+<text x="370" y="747" font-size="9" fill="#1f2328" text-anchor="middle">椅背朝南·娃朝北↑</text>
+<circle cx="430" cy="732" r="8" fill="#fbefff" stroke="#c297ff" stroke-width="1"/>
+<text x="430" y="732" font-size="9" fill="#1f2328" text-anchor="middle" dominant-baseline="central">妈</text>
+<text x="444" y="736" font-size="10" fill="#656d76">侧边喂·托盘碗勺＋椅旁尿布</text>
+<!-- 机位 markers 餐厅 -->
+<circle cx="122" cy="736" r="11" fill="#fff8c5" stroke="#d4a72c" stroke-width="1.2"/>
+<text x="122" y="736" font-size="9" fill="#1f2328" text-anchor="middle" dominant-baseline="central">C4</text>
+<line x1="133" y1="732" x2="330" y2="732" stroke="#9a6700" stroke-width="1.6" marker-end="url(#a)"/>
+<circle cx="370" cy="538" r="11" fill="#ccf5f1" stroke="#3fb9a8" stroke-width="1.2"/>
+<text x="370" y="538" font-size="9" fill="#1f2328" text-anchor="middle" dominant-baseline="central">C5</text>
+<line x1="370" y1="549" x2="370" y2="720" stroke="#1a7f72" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="40" y="786" font-size="10" fill="#1f2328">C4 餐桌机位 A（镜7/9，备餐通道入口斜向客厅）　C5 餐桌机位 B 前移版（镜8/10，贴餐桌北端外侧正中沿轴线朝南拍正脸、85mm 收近）</text>
+<text x="40" y="802" font-size="10" fill="#656d76">南 · 客厅方向；爸爸从客厅方向快步入画、抱起后往走廊（客餐相接处右侧 D2）走，不跟去厕所</text>
+
+<!-- 成片画面预期 -->
+<line x1="40" y1="824" x2="720" y2="824" stroke="#d0d7de" stroke-width="1"/>
+<text x="40" y="848" font-size="14" font-weight="600" fill="#1f2328">成片画面预期（脚本「画面左/右」以此栏为准，不对着俯视图写）</text>
+
+<rect x="40" y="862" width="328" height="82" rx="8" fill="#ddf4ff" stroke="#54aeff" stroke-width="1"/>
+<text x="52" y="881" font-size="12" font-weight="600" fill="#1f2328">C1 客厅沙发主机位（镜1／2／3）</text>
+<text x="52" y="899" font-size="11" fill="#1f2328">画面左＝西电视柜、右＝东沙发、深处＝北阳台白纱</text>
+<text x="52" y="916" font-size="11" fill="#1f2328">妈妈坐沙发（画面右）面朝西横向托抱；镜2 推近 50mm</text>
+<text x="52" y="933" font-size="11" fill="#1f2328">只框娃头脸肩＋妈妈托手与贴唇奶瓶（表情锚①）</text>
+
+<rect x="392" y="862" width="328" height="82" rx="8" fill="#fff8c5" stroke="#d4a72c" stroke-width="1"/>
+<text x="404" y="881" font-size="12" font-weight="600" fill="#1f2328">C2 客厅爬行垫三人机位（镜4／6）</text>
+<text x="404" y="899" font-size="11" fill="#1f2328">画面右＝东沙发、左＝西电视柜，两层地毯边同时可见</text>
+<text x="404" y="916" font-size="11" fill="#1f2328">爬行垫居中，妈妈在垫南边、爸爸在垫北侧、尿布在垫边</text>
+<text x="404" y="933" font-size="11" fill="#1f2328">三人同框：手伸垫边＋爸爸递尿布＋两人同时抿嘴</text>
+
+<rect x="40" y="954" width="328" height="82" rx="8" fill="#ccf5f1" stroke="#3fb9a8" stroke-width="1"/>
+<text x="52" y="973" font-size="12" font-weight="600" fill="#1f2328">C3 趴卧正脸贴地机位（镜5）</text>
+<text x="52" y="991" font-size="11" fill="#1f2328">顺娃脸朝向：南端贴地约 10cm 朝北拍正脸，不用顶拍</text>
+<text x="52" y="1008" font-size="11" fill="#1f2328">正脸居中＋淡紫蘑菇牙胶在画面下方＋双腿踢动可见</text>
+<text x="52" y="1025" font-size="11" fill="#1f2328">大人不入画；表情锚②与镜2 逐笔一致</text>
+
+<rect x="392" y="954" width="328" height="82" rx="8" fill="#ddf4ff" stroke="#54aeff" stroke-width="1"/>
+<text x="404" y="973" font-size="12" font-weight="600" fill="#1f2328">C4 餐桌机位 A（镜7／9）</text>
+<text x="404" y="991" font-size="11" fill="#1f2328">浅木地板前景、桌面从下沿斜向远处、三只球罩同高同亮</text>
+<text x="404" y="1008" font-size="11" fill="#1f2328">儿童椅在远端短边正中，见座舱内侧与白托盘、安全带</text>
+<text x="404" y="1025" font-size="11" fill="#1f2328">背景客厅与沙发；妈妈放勺拿尿布＋抬头喊爸爸</text>
+
+<rect x="40" y="1046" width="680" height="86" rx="8" fill="#ccf5f1" stroke="#3fb9a8" stroke-width="1"/>
+<text x="52" y="1065" font-size="12" font-weight="600" fill="#1f2328">C5 餐桌机位 B 前移版（镜8／10，去岛台后贴餐桌北端外侧正中，同 D61 口径）</text>
+<text x="52" y="1083" font-size="11" fill="#1f2328">站餐桌北端短边外侧一步正中、沿餐桌轴线顺娃正脸从北朝南拍，1.55m 平视微俯；红线：不越餐桌北端进桌面上方</text>
+<text x="52" y="1100" font-size="11" fill="#1f2328">镜8 85mm 收近＝妈妈＋阿森两张脸同框更近更大、正脸居画面中下、白托盘碗勺在下沿、表情锚③五官清楚</text>
+<text x="52" y="1117" font-size="11" fill="#1f2328">镜10 同机位松到 35mm 保三人走位：爸爸客厅入画→解带抱起→走廊方向出画＋妈妈弯嘴角＋wink（不跟去厕所）</text>
+
+<text x="40" y="1148" font-size="11" fill="#656d76">此图仅用于出图时看懂空间方位（喂 GPT 可随图附），不可把灰块／文字／箭头画进成片画面。</text>
+</svg>

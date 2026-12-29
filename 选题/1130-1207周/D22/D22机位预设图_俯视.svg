@@ -1,0 +1,46 @@
+<svg viewBox="0 0 680 620" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>D22《再喝一口》机位预设图俯视图</title>
+<desc>客厅俯视平面图，标出电视柜沙发爬行垫方位、妈妈阿森站位、主机位与奶瓶同框近景机位朝向及成片画面预期。</desc>
+<text x="40" y="30" font-size="15" font-weight="500" fill="#1f2328">D22 两机位俯视图 · 主机位在客餐交界靠柜墙向北拍，近景机位在爬行垫上方斜俯</text>
+<rect x="120" y="70" width="440" height="300" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="140" y="92" font-size="12" fill="#656d76">北（阳台端）</text>
+<rect x="128" y="78" width="46" height="284" rx="3" fill="#ddf4ff" stroke="#54aeff" stroke-width="1"/>
+<text x="151" y="210" font-size="12" fill="#1f2328" transform="rotate(-90 151 210)" text-anchor="middle">电视柜（西）</text>
+<rect x="506" y="96" width="46" height="200" rx="3" fill="#dafbe1" stroke="#4ac26b" stroke-width="1"/>
+<text x="529" y="196" font-size="12" fill="#1f2328" transform="rotate(-90 529 196)" text-anchor="middle">沙发（东）</text>
+<rect x="196" y="150" width="220" height="160" rx="3" fill="#fff8c5" stroke="#d4a72c" stroke-width="1"/>
+<rect x="212" y="164" width="188" height="132" rx="3" fill="#fff1c5" stroke="#d4a72c" stroke-width="1"/>
+<text x="306" y="240" font-size="12" fill="#1f2328" text-anchor="middle">爬行垫（暖燕麦）</text>
+<text x="306" y="258" font-size="12" fill="#656d76" text-anchor="middle">米白大地毯在上、两层边</text>
+<circle cx="300" cy="278" r="9" fill="#ffebe9" stroke="#ff8182" stroke-width="1"/>
+<text x="300" y="278" font-size="11" fill="#1f2328" text-anchor="middle" dominant-baseline="central">妈</text>
+<circle cx="300" cy="261" r="6" fill="#ffebe9" stroke="#ff8182" stroke-width="1"/>
+<text x="300" y="261" font-size="11" fill="#1f2328" text-anchor="middle" dominant-baseline="central">森</text>
+<text x="316" y="282" font-size="12" fill="#656d76">妈妈垫上偏南、面朝北偏镜头；阿森仰躺脸朝镜头</text>
+<rect x="452" y="300" width="96" height="26" rx="3" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="500" y="317" font-size="12" fill="#1f2328" text-anchor="middle">走廊口 D2（东）</text>
+<circle cx="176" cy="356" r="11" fill="#fbefff" stroke="#c297ff" stroke-width="1"/>
+<text x="176" y="356" font-size="11" fill="#1f2328" text-anchor="middle" dominant-baseline="central">M1</text>
+<line x1="187" y1="348" x2="300" y2="262" stroke="#8250df" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<text x="150" y="386" font-size="12" fill="#1f2328">M1 主机位：客餐交界靠柜墙、高1.2m、向北（阳台）拍</text>
+<circle cx="306" cy="140" r="11" fill="#ccf5f1" stroke="#3fb9a8" stroke-width="1"/>
+<text x="306" y="140" font-size="11" fill="#1f2328" text-anchor="middle" dominant-baseline="central">M2</text>
+<line x1="306" y1="151" x2="306" y2="252" stroke="#1a7f72" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<text x="322" y="140" font-size="12" fill="#1f2328">M2 奶瓶同框近景：垫上方斜俯拍</text>
+<text x="120" y="404" font-size="12" fill="#656d76">南（客餐交界／玄关在镜头背后，不入画）</text>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<line x1="40" y1="428" x2="640" y2="428" stroke="#d0d7de" stroke-width="1"/>
+<text x="40" y="452" font-size="14" font-weight="500" fill="#1f2328">成片画面预期（脚本「画面左/右」以此栏为准，不对着俯视图写）</text>
+<rect x="40" y="464" width="290" height="86" rx="8" fill="#ddf4ff" stroke="#54aeff" stroke-width="1"/>
+<text x="52" y="484" font-size="13" font-weight="500" fill="#1f2328">M1 主机位（镜1/3/7）</text>
+<text x="52" y="503" font-size="12" fill="#1f2328">画面左＝西(电视柜)、右＝东(沙发)、深处＝北(阳台白纱)</text>
+<text x="52" y="521" font-size="12" fill="#1f2328">妈妈坐垫偏南、阿森脸朝镜头可见；垫上斜光带</text>
+<text x="52" y="539" font-size="12" fill="#1f2328">爸爸从画面右侧(东侧走廊口)进画</text>
+<rect x="350" y="464" width="290" height="86" rx="8" fill="#ccf5f1" stroke="#3fb9a8" stroke-width="1"/>
+<text x="362" y="484" font-size="13" font-weight="500" fill="#1f2328">M2 奶瓶同框近景（镜2/4/5/6）</text>
+<text x="362" y="503" font-size="12" fill="#1f2328">斜俯垫面、阿森正脸朝镜头、妈妈只有手入画</text>
+<text x="362" y="521" font-size="12" fill="#1f2328">镜5 正脸近景：只框脸＋含着的奶嘴，橙皮不入画</text>
+<text x="362" y="539" font-size="12" fill="#1f2328">背景＝沙发下沿与电视柜方向、垫面斜光带</text>
+<text x="40" y="578" font-size="12" fill="#656d76">此图仅用于出图时看懂空间方位（喂 GPT 可随图附），不可把灰块／文字／箭头画进成片画面。</text>
+<text x="40" y="598" font-size="12" fill="#656d76">机位固定不推拉；两段之间沿用同一对话框续写、靠画面连续性锁方位。</text>
+</svg>
