@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#1f6feb"/>
+    </marker>
+    <marker id="arrow2" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#d97706"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="900" fill="#ffffff"/>
+  <text x="40" y="44" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#1f2328">D206 两机位俯视图（拼接床在西贴西窗 · 东墙靠南开门 · C2 门口近景专拍爸爸进门正脸）</text>
+
+  <!-- 房间框 -->
+  <rect x="40" y="68" width="1120" height="530" rx="10" fill="#fafafa" stroke="#d0d7de" stroke-width="1.5"/>
+  <!-- 主卧俯视：上北下南左西右东 -->
+  <g transform="translate(90,60)">
+    <text x="220" y="14" font-family="PingFang SC, sans-serif" font-size="14" font-weight="600" fill="#57606a" text-anchor="middle">北 · 床头墙（菱格软包床头＋两幅粉彩小画）</text>
+    <text x="10" y="265" font-family="PingFang SC, sans-serif" font-size="13" fill="#57606a" transform="rotate(-90 10 265)">西 · 整面平直矩形平窗（窗帘拉到底留两指缝）</text>
+    <text x="510" y="265" font-family="PingFang SC, sans-serif" font-size="13" fill="#57606a" transform="rotate(90 510 265)">东 · 整面通顶衣柜（靠南端开门）</text>
+    <text x="220" y="510" font-family="PingFang SC, sans-serif" font-size="14" fill="#57606a" text-anchor="middle">南 · 书桌中段（主机位镜头背后，不入画）</text>
+
+    <!-- 墙体 -->
+    <rect x="30" y="28" width="454" height="462" fill="#fffdf8" stroke="#30363d" stroke-width="3"/>
+    <!-- 西窗 -->
+    <rect x="25" y="110" width="10" height="230" fill="#b6d4f5" stroke="#388bfd" stroke-width="1.5"/>
+    <!-- 东墙衣柜 -->
+    <rect x="414" y="28" width="70" height="340" fill="#f0e6d8" stroke="#b08968" stroke-width="1.5"/>
+    <text x="449" y="185" font-family="PingFang SC, sans-serif" font-size="12" fill="#6b4f3a" text-anchor="middle" transform="rotate(90 449 185)">通顶衣柜（从上到下一样暗）</text>
+    <!-- 东墙靠南门洞 + 门扇 + 走廊暖黄 -->
+    <rect x="484" y="368" width="16" height="96" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/>
+    <text x="528" y="374" font-family="PingFang SC, sans-serif" font-size="11" fill="#92400e" transform="rotate(90 528 374)">东墙靠南房门（开30公分）</text>
+    <path d="M484,368 A96,96 0 0,1 388,464" fill="none" stroke="#b45309" stroke-width="1.5" stroke-dasharray="5 4"/>
+    <line x1="484" y1="368" x2="388" y2="368" stroke="#b45309" stroke-width="3"/>
+    <rect x="500" y="368" width="26" height="96" fill="#fff3c4" opacity="0.8"/>
+
+    <!-- 双人床（1.8m×2m，床头贴北墙） -->
+    <rect x="130" y="40" width="216" height="240" rx="6" fill="#f5e6d3" stroke="#a27a56" stroke-width="2"/>
+    <rect x="134" y="40" width="208" height="14" rx="3" fill="#d9c2a8"/>
+    <text x="238" y="130" font-family="PingFang SC, sans-serif" font-size="14" font-weight="600" fill="#6b4f3a" text-anchor="middle">双人床 1.8×2.0m</text>
+    <text x="238" y="148" font-family="PingFang SC, sans-serif" font-size="11" fill="#8a6d53" text-anchor="middle">床头贴北墙 · 床身南北走向</text>
+
+    <!-- 拼接婴儿床（0.6m×2m，贴西墙窗台下，靠大床东侧无栏杆） -->
+    <rect x="38" y="40" width="92" height="240" fill="#fffaf0" stroke="#a27a56" stroke-width="2"/>
+    <line x1="38" y1="40" x2="38" y2="280" stroke="#8a6d53" stroke-width="5"/>
+    <line x1="38" y1="40" x2="130" y2="40" stroke="#8a6d53" stroke-width="5"/>
+    <line x1="38" y1="280" x2="130" y2="280" stroke="#8a6d53" stroke-width="5"/>
+    <text x="84" y="155" font-family="PingFang SC, sans-serif" font-size="12" font-weight="600" fill="#6b4f3a" text-anchor="middle">拼接床</text>
+    <text x="84" y="172" font-family="PingFang SC, sans-serif" font-size="11" fill="#8a6d53" text-anchor="middle">0.6×2.0m</text>
+    <text x="84" y="245" font-family="PingFang SC, sans-serif" font-size="10" fill="#b45309" text-anchor="middle">东侧无栏杆</text>
+    <text x="84" y="260" font-family="PingFang SC, sans-serif" font-size="10" fill="#b45309" text-anchor="middle">两床贴死齐平</text>
+    <line x1="130" y1="40" x2="130" y2="280" stroke="#d97706" stroke-width="3" stroke-dasharray="6 4"/>
+    <text x="135" y="52" font-family="PingFang SC, sans-serif" font-size="10" font-weight="600" fill="#b45309">接缝</text>
+
+    <!-- 床尾凳 + 地毯 -->
+    <rect x="150" y="296" width="170" height="36" rx="5" fill="#e8d9c5" stroke="#a27a56" stroke-width="1.5"/>
+    <text x="235" y="319" font-family="PingFang SC, sans-serif" font-size="11" fill="#6b4f3a" text-anchor="middle">床尾凳（小兔布偶＋针织毯）</text>
+    <rect x="90" y="340" width="290" height="90" rx="4" fill="#f3ede3" stroke="#d5c8b8" stroke-width="1"/>
+    <text x="235" y="422" font-family="PingFang SC, sans-serif" font-size="11" fill="#9a8b78" text-anchor="middle">床前米白地毯</text>
+    <rect x="180" y="446" width="144" height="44" rx="4" fill="#efe6da" stroke="#a27a56" stroke-width="1.5"/>
+    <text x="252" y="473" font-family="PingFang SC, sans-serif" font-size="11" fill="#6b4f3a" text-anchor="middle">书桌（镜头背后）</text>
+
+    <!-- 人物摆放（俯视）：妈妈与爸爸紧挨坐大床西侧沿靠接缝，面朝南偏西＝朝 C1 正脸 -->
+    <circle cx="84" cy="150" r="15" fill="#fbbf24" stroke="#b45309" stroke-width="2"/>
+    <text x="84" y="148" font-family="PingFang SC, sans-serif" font-size="10" font-weight="700" fill="#78350f" text-anchor="middle">阿森</text>
+    <text x="84" y="160" font-family="PingFang SC, sans-serif" font-size="9" fill="#78350f" text-anchor="middle">头↑北</text>
+    <circle cx="150" cy="196" r="14" fill="#f9a8d4" stroke="#be185d" stroke-width="2"/>
+    <text x="150" y="200" font-family="PingFang SC, sans-serif" font-size="10" font-weight="700" fill="#831843" text-anchor="middle">妈妈</text>
+    <!-- 爸爸镜4 在门口 -->
+    <circle cx="458" cy="416" r="15" fill="#93c5fd" stroke="#1d4ed8" stroke-width="2"/>
+    <text x="458" y="420" font-family="PingFang SC, sans-serif" font-size="10" font-weight="700" fill="#1e3a8a" text-anchor="middle">爸爸</text>
+    <!-- 爸爸镜7-9 坐妈妈旁边（大床西侧沿靠接缝偏南） -->
+    <circle cx="156" cy="236" r="13" fill="#93c5fd" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="3 2"/>
+    <text x="156" y="240" font-family="PingFang SC, sans-serif" font-size="9" font-weight="700" fill="#1e3a8a" text-anchor="middle">爸爸</text>
+    <text x="176" y="248" font-family="PingFang SC, sans-serif" font-size="9" fill="#1e3a8a">镜7-9 紧挨妈妈旁边</text>
+
+    <!-- 阿森朝东爬约30公分箭头 -->
+    <line x1="100" y1="150" x2="124" y2="150" stroke="#d97706" stroke-width="2.5" marker-end="url(#arrow2)"/>
+    <text x="112" y="130" font-family="PingFang SC, sans-serif" font-size="9" fill="#b45309" text-anchor="middle">朝东爬</text>
+
+    <!-- C1 主机位（接缝南延线、床尾凳西端外侧） -->
+    <circle cx="128" cy="338" r="17" fill="#1f6feb"/>
+    <text x="128" y="343" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">C1</text>
+    <line x1="128" y1="320" x2="128" y2="196" stroke="#1f6feb" stroke-width="3" marker-end="url(#arrow)"/>
+    <text x="128" y="378" font-family="PingFang SC, sans-serif" font-size="11" font-weight="600" fill="#1f6feb" text-anchor="middle">主机位（接缝南延线）</text>
+    <text x="128" y="393" font-family="PingFang SC, sans-serif" font-size="10" fill="#1f6feb" text-anchor="middle">距床尾60cm·朝北略俯·高1m</text>
+
+    <!-- C2 门口近景机位（新增，专拍镜4 爸爸正脸） -->
+    <circle cx="356" cy="344" r="17" fill="#d97706"/>
+    <text x="356" y="349" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">C2</text>
+    <line x1="368" y1="352" x2="452" y2="410" stroke="#d97706" stroke-width="3" marker-end="url(#arrow2)"/>
+    <text x="268" y="378" font-family="PingFang SC, sans-serif" font-size="11" font-weight="600" fill="#b45309">门口近景机位（新增）</text>
+    <text x="268" y="393" font-family="PingFang SC, sans-serif" font-size="10" fill="#b45309">距门约1.2m·朝东偏南·50mm</text>
+  </g>
+
+  <text x="40" y="614" font-family="PingFang SC, sans-serif" font-size="12" fill="#1f6feb">C1 卧室·夜景主机位（镜1/2/3/5/6/7/8/9/10）：接缝南延线、床尾凳西端外侧、距床尾60cm、高约1m朝北略俯、镜头压接缝中线。</text>
+  <text x="40" y="632" font-family="PingFang SC, sans-serif" font-size="12" fill="#1f6feb">床尾凳与东墙靠南门均不入画；妈妈与爸爸紧挨坐大床西侧沿靠接缝，正脸对 C1。</text>
+  <text x="40" y="650" font-family="PingFang SC, sans-serif" font-size="12" fill="#b45309">C2 门口近景机位（新增，只拍镜4）：贴大床东南角、距东墙靠南房门约1.2m，朝东偏南50mm只框门框＋爸爸半身正脸，妈妈与阿森不入画。</text>
+
+  <line x1="40" y1="668" x2="1160" y2="668" stroke="#d0d7de" stroke-width="1.5"/>
+  <text x="40" y="696" font-family="PingFang SC, sans-serif" font-size="17" font-weight="700" fill="#1f2328">成片画面预期（脚本「画面左／右」以此栏为准，对着俯视图写）</text>
+
+  <!-- 预期卡片 C1 -->
+  <rect x="40" y="712" width="540" height="150" rx="8" fill="#eff6ff" stroke="#1f6feb" stroke-width="1.5"/>
+  <text x="56" y="736" font-family="PingFang SC, sans-serif" font-size="14" font-weight="700" fill="#1f6feb">C1 主机位（镜1/2/3/5/6/7/8/9/10）</text>
+  <text x="56" y="760" font-family="PingFang SC, sans-serif" font-size="12" fill="#1f2328">画面左＝西：拼接床＋西窗缝冷白；画面右＝东：大床＋衣柜暗部；床尾凳不入画、东墙靠南门框不入画。</text>
+  <text x="56" y="782" font-family="PingFang SC, sans-serif" font-size="12" fill="#1f2328">深处＝北墙软包床头；妈妈与爸爸紧挨坐大床西侧沿靠接缝（妈妈北、爸爸南），面朝南偏西正脸对镜头。</text>
+  <text x="56" y="804" font-family="PingFang SC, sans-serif" font-size="12" fill="#1f2328">镜6 阿森从拼接床朝东爬到接缝是清楚的横向位移；爸爸在画面右侧画外门边看着他。</text>
+  <text x="56" y="826" font-family="PingFang SC, sans-serif" font-size="12" fill="#1f2328">镜8 爸爸抱起阿森后转向南正脸对镜头，阿森抓脸的手在画面中央、妈妈同框在旁边。</text>
+  <text x="56" y="848" font-family="PingFang SC, sans-serif" font-size="12" fill="#57606a">镜9 妈妈挥手「出去」、爸爸敬礼「遵命」后往画面右侧出画；门框由 C2 镜4 单拍。</text>
+
+  <!-- 预期卡片 C2 -->
+  <rect x="620" y="712" width="540" height="150" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
+  <text x="636" y="736" font-family="PingFang SC, sans-serif" font-size="14" font-weight="700" fill="#b45309">C2 门口近景（只拍镜4）</text>
+  <text x="636" y="760" font-family="PingFang SC, sans-serif" font-size="12" fill="#1f2328">画面＝东墙靠南暖燕麦色房门＋门框＋走廊暖黄一线。</text>
+  <text x="636" y="782" font-family="PingFang SC, sans-serif" font-size="12" fill="#1f2328">爸爸半身正脸在门框里、眼睛紧张眯着盯床、脚步轻抬轻落。</text>
+  <text x="636" y="804" font-family="PingFang SC, sans-serif" font-size="12" fill="#1f2328">右侧边缘＝东墙衣柜暗部；门缝光只落窄地板、不照亮整张床。</text>
+  <text x="636" y="826" font-family="PingFang SC, sans-serif" font-size="12" fill="#1f2328">妈妈／阿森／拼接床全不入画，警觉留到镜5 正面打。</text>
+  <text x="636" y="848" font-family="PingFang SC, sans-serif" font-size="12" fill="#57606a">C1 从南往北只能拍到爸爸进门侧脸，故镜4 单独用 C2 拍正脸。</text>
+
+  <text x="40" y="886" font-family="PingFang SC, sans-serif" font-size="12" fill="#57606a">此图仅用于出图时看懂空间方位（喂 GPT 可随图附），不可把灰块／文字／箭头画进成片画面。</text>
+</svg>
